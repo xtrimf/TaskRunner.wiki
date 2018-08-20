@@ -12,3 +12,19 @@ const LDAP_SEARCH_PATH = 'DC=company,DC=com'                   // example: 'DC=c
 ```
 
 [ADExplorer](https://docs.microsoft.com/en-us/sysinternals/downloads/adexplorer) is a great tool to get the  AD path
+
+
+### users.js
+```js
+           //users for authentication
+            let rawUsers = [
+              { user: 'user1',   tasks:[], token:'', expiration:''},    // here enter users that have access. fill in
+              { user: 'user2',   tasks:[], token:'', expiration:''}     // only 'user', all rest should be empty.
+            ]
+
+            //permissions per task
+            const permissions = [
+              {task: 'task1',   users: ['user1']},                    // this is where you add tasks, and permissions per task.
+              {task: 'task2',   users: ['user1','user2']}
+            ]
+```
