@@ -28,3 +28,10 @@ const LDAP_SEARCH_PATH = 'DC=company,DC=com'                   // example: 'DC=c
               {task: 'task2',   users: ['user1','user2']}
             ]
 ```
+
+### index.js
+```js
+var socket = io.connect('http://localhost:3131');  // change the 'localhost' to ip address of the NodeJS server
+```
+
+Thats it. fire it up!
